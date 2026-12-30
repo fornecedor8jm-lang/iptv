@@ -1,9 +1,1 @@
-{
-  "streams": [
-    {
-      "name": "LPM TV",
-      "title": "Ao vivo (site oficial)",
-      "externalUrl": "https://lpmtv.com/live"
-    }
-  ]
-}
+{"streams":[{"externalUrl":"https://player.castr.com/playlist/69f4b52386031b5a696fc32a?loop=on&autoPlayNext=true&autoplay=true","name":"LPM TV","title":"Ao vivo"}]}
