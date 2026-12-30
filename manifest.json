@@ -1,0 +1,28 @@
+{
+  "id": "community.lpmtv.live",
+  "version": "1.0.0",
+  "name": "LPM TV Ao Vivo",
+  "description": "Assista à transmissão ao vivo da LPM TV direto no Stremio.",
+  "logo": "https://lpmtv.com/wp-content/uploads/2025/08/LPM.png",
+  "resources": [
+    "catalog",
+    "meta",
+    "stream"
+  ],
+  "types": [
+    "tv"
+  ],
+  "catalogs": [
+    {
+      "type": "tv",
+      "id": "lpmtv-live",
+      "name": "LPM TV"
+    }
+  ],
+  "idPrefixes": [
+    "lpmtv-"
+  ],
+  "behaviorHints": {
+    "configurable": false
+  }
+}

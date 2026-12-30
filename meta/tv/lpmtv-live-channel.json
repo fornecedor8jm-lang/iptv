@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "lpmtv-live-channel",
+    "type": "tv",
+    "name": "LPM TV",
+    "poster": "https://lpmtv.com/wp-content/uploads/2025/08/LPM.png",
+    "posterShape": "square",
+    "background": "https://lpmtv.com/wp-content/uploads/2025/08/LPM.png",
+    "logo": "https://lpmtv.com/wp-content/uploads/2025/08/LPM.png",
+    "description": "Transmissão ao vivo da LPM TV (canal 10.4), do Suriname.",
+    "genres": [
+      "Ao vivo",
+      "Variedades"
+    ]
+  }
+}
