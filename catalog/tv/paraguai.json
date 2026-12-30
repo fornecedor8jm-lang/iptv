@@ -5,7 +5,7 @@
       "type": "tv",
       "name": "Latele",
       "posterShape": "square",
-      "description": "Canal paraguaio ao vivo.",
+      "description": "Canal paraguaio ao vivo. Agora (20:30–22:00): Telenoche Noticias.",
       "genres": [
         "Paraguai",
         "Ao vivo"
@@ -19,7 +19,7 @@
       "type": "tv",
       "name": "Telefuturo",
       "posterShape": "square",
-      "description": "Canal paraguaio ao vivo. Agora (20:00–21:00): Karsu, la fuerza de una madre. A seguir (21:00): Bajo Presión.",
+      "description": "Canal paraguaio ao vivo. Agora (19:00–21:00): Telediario. A seguir (21:00): Vale Todo.",
       "genres": [
         "Paraguai",
         "Ao vivo"
@@ -33,7 +33,7 @@
       "type": "tv",
       "name": "SNT",
       "posterShape": "square",
-      "description": "Canal paraguaio ao vivo. Agora (20:00–21:00): Lazos de sangre. A seguir (21:00): Suleimán.",
+      "description": "Canal paraguaio ao vivo. Agora (20:00–22:00): Noticiero 24 Horas. A seguir (22:00): Lazos de sangre.",
       "genres": [
         "Paraguai",
         "Ao vivo"
@@ -47,7 +47,7 @@
       "type": "tv",
       "name": "Trece",
       "posterShape": "square",
-      "description": "Canal paraguaio ao vivo. Agora (20:15–21:30): Tercer tiempo. A seguir (21:30): El noticiero - Tercera edición.",
+      "description": "Canal paraguaio ao vivo. Agora (20:45–21:45): 100 paraguayos dicen. A seguir (21:45): Más de 100.",
       "genres": [
         "Paraguai",
         "Ao vivo"
@@ -75,7 +75,7 @@
       "type": "tv",
       "name": "Paravisión",
       "posterShape": "square",
-      "description": "Canal paraguaio ao vivo. Agora (20:00–21:00): Hombre al agua. A seguir (21:00): Fear Factor.",
+      "description": "Canal paraguaio ao vivo. Agora (20:00–21:00): Kung fu. A seguir (21:00): Paravision Noticias.",
       "genres": [
         "Paraguai",
         "Ao vivo"
@@ -89,7 +89,7 @@
       "type": "tv",
       "name": "NPY",
       "posterShape": "square",
-      "description": "Canal paraguaio ao vivo. Agora (20:30–21:00): Paraguay productivo. A seguir (21:00): Telediario.",
+      "description": "Canal paraguaio ao vivo. Agora (20:00–21:00): Sin Vueltas. A seguir (21:00): La Jornada.",
       "genres": [
         "Paraguai",
         "Ao vivo"
@@ -117,7 +117,7 @@
       "type": "tv",
       "name": "Paraguay TV",
       "posterShape": "square",
-      "description": "Canal paraguaio ao vivo. Agora (20:30–21:00): Discovery en Guaraní. A seguir (21:00): Paraguay noticias - Edición central.",
+      "description": "Canal paraguaio ao vivo. Agora (20:00–21:00): Curiosidades. A seguir (21:00): Plenamente.",
       "genres": [
         "Paraguai",
         "Ao vivo"
@@ -145,7 +145,7 @@
       "type": "tv",
       "name": "Unicanal",
       "posterShape": "square",
-      "description": "Canal paraguaio ao vivo. Agora (20:00–22:00): El repasador. A seguir (22:00): Noticiero Central.",
+      "description": "Canal paraguaio ao vivo. Agora (20:45–22:00): El péndulo. A seguir (22:00): El repasador.",
       "genres": [
         "Paraguai",
         "Ao vivo"
