@@ -19,7 +19,7 @@
       "type": "tv",
       "name": "TV Cultura",
       "posterShape": "square",
-      "description": "Canal brasileiro ao vivo. Agora (20:00–20:45): Jornal da Tarde. A seguir (20:45): Cocoricó na Cidade.",
+      "description": "Canal brasileiro ao vivo. Agora (20:45–21:00): Cocoricó na Cidade. A seguir (21:00): Cocoricó.",
       "genres": [
         "Brasil",
         "Ao vivo"
@@ -117,7 +117,7 @@
       "type": "tv",
       "name": "TV Aparecida",
       "posterShape": "square",
-      "description": "Canal brasileiro ao vivo. Agora (20:00–20:45): Missa de Aparecida - Santuário Nacional. A seguir (20:45): Devotos Mirins Show.",
+      "description": "Canal brasileiro ao vivo. Agora (20:45–21:00): Devotos Mirins Show. A seguir (21:00): Sabor de Vida.",
       "genres": [
         "Brasil",
         "Ao vivo"

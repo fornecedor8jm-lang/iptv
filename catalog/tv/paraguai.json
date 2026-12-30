@@ -19,7 +19,7 @@
       "type": "tv",
       "name": "Telefuturo",
       "posterShape": "square",
-      "description": "Canal paraguaio ao vivo. Agora (20:00–21:00): Bajo Presión. A seguir (21:00): Fin de transmisión.",
+      "description": "Canal paraguaio ao vivo. Agora (20:00–21:00): Karsu, la fuerza de una madre. A seguir (21:00): Bajo Presión.",
       "genres": [
         "Paraguai",
         "Ao vivo"
@@ -33,7 +33,7 @@
       "type": "tv",
       "name": "SNT",
       "posterShape": "square",
-      "description": "Canal paraguaio ao vivo. Agora (20:00–21:00): Suleimán. A seguir (21:00): Falsa identidad.",
+      "description": "Canal paraguaio ao vivo. Agora (20:00–21:00): Lazos de sangre. A seguir (21:00): Suleimán.",
       "genres": [
         "Paraguai",
         "Ao vivo"
@@ -47,7 +47,7 @@
       "type": "tv",
       "name": "Trece",
       "posterShape": "square",
-      "description": "Canal paraguaio ao vivo. Agora (20:30–21:00): El noticiero - Tercera edición. A seguir (21:00): Trece deportes.",
+      "description": "Canal paraguaio ao vivo. Agora (20:15–21:30): Tercer tiempo. A seguir (21:30): El noticiero - Tercera edición.",
       "genres": [
         "Paraguai",
         "Ao vivo"
@@ -75,7 +75,7 @@
       "type": "tv",
       "name": "Paravisión",
       "posterShape": "square",
-      "description": "Canal paraguaio ao vivo. Agora (20:00–21:00): Fear Factor. A seguir (21:00): Fin de transmisión.",
+      "description": "Canal paraguaio ao vivo. Agora (20:00–21:00): Hombre al agua. A seguir (21:00): Fear Factor.",
       "genres": [
         "Paraguai",
         "Ao vivo"
@@ -89,7 +89,7 @@
       "type": "tv",
       "name": "NPY",
       "posterShape": "square",
-      "description": "Canal paraguaio ao vivo. Agora (20:00–21:00): Telediario. A seguir (21:00): Fin de transmisión.",
+      "description": "Canal paraguaio ao vivo. Agora (20:30–21:00): Paraguay productivo. A seguir (21:00): Telediario.",
       "genres": [
         "Paraguai",
         "Ao vivo"
@@ -117,7 +117,7 @@
       "type": "tv",
       "name": "Paraguay TV",
       "posterShape": "square",
-      "description": "Canal paraguaio ao vivo. Agora (20:00–21:00): Paraguay noticias - Edición central. A seguir (21:00): Duplex nacional.",
+      "description": "Canal paraguaio ao vivo. Agora (20:30–21:00): Discovery en Guaraní. A seguir (21:00): Paraguay noticias - Edición central.",
       "genres": [
         "Paraguai",
         "Ao vivo"
@@ -145,7 +145,7 @@
       "type": "tv",
       "name": "Unicanal",
       "posterShape": "square",
-      "description": "Canal paraguaio ao vivo. Agora (19:00–21:00): El repasador. A seguir (21:00): Noticiero Central.",
+      "description": "Canal paraguaio ao vivo. Agora (20:00–22:00): El repasador. A seguir (22:00): Noticiero Central.",
       "genres": [
         "Paraguai",
         "Ao vivo"
