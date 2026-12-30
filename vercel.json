@@ -31,5 +31,12 @@
       "source": "/stream/tv/:id.json",
       "destination": "/api/stream?id=:id"
     }
-  ]
+  ],
+  "functions": {
+    "api/*.js": {
+      "regions": [
+        "gru1"
+      ]
+    }
+  }
 }
