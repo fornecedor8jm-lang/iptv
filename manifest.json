@@ -16,7 +16,13 @@
     {
       "type": "tv",
       "id": "lpmtv-live",
-      "name": "LPM TV"
+      "name": "LPM TV",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        }
+      ]
     }
   ],
   "idPrefixes": [

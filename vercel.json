@@ -1,1 +1,1 @@
-{"headers":[{"headers":[{"key":"Access-Control-Allow-Origin","value":"*"}],"source":"/(.*)"}]}
+{"headers":[{"headers":[{"key":"Access-Control-Allow-Origin","value":"*"}],"source":"/(.*)"}],"rewrites":[{"destination":"/catalog/tv/lpmtv-live.json","source":"/catalog/tv/lpmtv-live/search=:query.json"}]}
