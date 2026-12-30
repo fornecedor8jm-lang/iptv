@@ -1,8 +1,8 @@
 {
   "id": "community.lpmtv.live",
-  "version": "1.0.2",
-  "name": "LPM TV Ao Vivo",
-  "description": "Assista à transmissão ao vivo da LPM TV direto no Stremio.",
+  "version": "2.0.0",
+  "name": "Canais PY & BR + LPM TV",
+  "description": "Canais ao vivo do Paraguai e do Brasil tocando dentro do app, com guia de programação (EPG), mais a LPM TV.",
   "logo": "https://lpmtv.com/wp-content/uploads/2025/08/LPM.png",
   "resources": [
     "catalog",
@@ -13,6 +13,28 @@
     "tv"
   ],
   "catalogs": [
+    {
+      "type": "tv",
+      "id": "paraguai",
+      "name": "Paraguai",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "tv",
+      "id": "brasil",
+      "name": "Brasil",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        }
+      ]
+    },
     {
       "type": "tv",
       "id": "lpmtv-live",
@@ -26,6 +48,8 @@
     }
   ],
   "idPrefixes": [
+    "py-",
+    "br-",
     "lpmtv-"
   ],
   "behaviorHints": {

@@ -1,0 +1,186 @@
+{
+  "metas": [
+    {
+      "id": "py-latele",
+      "type": "tv",
+      "name": "Latele",
+      "posterShape": "square",
+      "description": "Canal paraguaio ao vivo.",
+      "genres": [
+        "Paraguai",
+        "Ao vivo"
+      ],
+      "poster": "https://i.imgur.com/Qcf6Qev.png",
+      "background": "https://i.imgur.com/Qcf6Qev.png",
+      "logo": "https://i.imgur.com/Qcf6Qev.png"
+    },
+    {
+      "id": "py-telefuturo",
+      "type": "tv",
+      "name": "Telefuturo",
+      "posterShape": "square",
+      "description": "Canal paraguaio ao vivo. Agora (20:00–21:00): Bajo Presión. A seguir (21:00): Fin de transmisión.",
+      "genres": [
+        "Paraguai",
+        "Ao vivo"
+      ],
+      "poster": "https://i.imgur.com/6lVrFvb.png",
+      "background": "https://i.imgur.com/6lVrFvb.png",
+      "logo": "https://i.imgur.com/6lVrFvb.png"
+    },
+    {
+      "id": "py-snt",
+      "type": "tv",
+      "name": "SNT",
+      "posterShape": "square",
+      "description": "Canal paraguaio ao vivo. Agora (20:00–21:00): Suleimán. A seguir (21:00): Falsa identidad.",
+      "genres": [
+        "Paraguai",
+        "Ao vivo"
+      ],
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/a/af/SNT_LOGO.jpg",
+      "background": "https://upload.wikimedia.org/wikipedia/commons/a/af/SNT_LOGO.jpg",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/a/af/SNT_LOGO.jpg"
+    },
+    {
+      "id": "py-trece",
+      "type": "tv",
+      "name": "Trece",
+      "posterShape": "square",
+      "description": "Canal paraguaio ao vivo. Agora (20:30–21:00): El noticiero - Tercera edición. A seguir (21:00): Trece deportes.",
+      "genres": [
+        "Paraguai",
+        "Ao vivo"
+      ],
+      "poster": "https://i.imgur.com/cgIv5QK.png",
+      "background": "https://i.imgur.com/cgIv5QK.png",
+      "logo": "https://i.imgur.com/cgIv5QK.png"
+    },
+    {
+      "id": "py-america",
+      "type": "tv",
+      "name": "América Paraguay",
+      "posterShape": "square",
+      "description": "Canal paraguaio ao vivo.",
+      "genres": [
+        "Paraguai",
+        "Ao vivo"
+      ],
+      "poster": "https://i.imgur.com/0COKxet.png",
+      "background": "https://i.imgur.com/0COKxet.png",
+      "logo": "https://i.imgur.com/0COKxet.png"
+    },
+    {
+      "id": "py-paravision",
+      "type": "tv",
+      "name": "Paravisión",
+      "posterShape": "square",
+      "description": "Canal paraguaio ao vivo. Agora (20:00–21:00): Fear Factor. A seguir (21:00): Fin de transmisión.",
+      "genres": [
+        "Paraguai",
+        "Ao vivo"
+      ],
+      "poster": "https://i.imgur.com/yd9Dw2G.png",
+      "background": "https://i.imgur.com/yd9Dw2G.png",
+      "logo": "https://i.imgur.com/yd9Dw2G.png"
+    },
+    {
+      "id": "py-npy",
+      "type": "tv",
+      "name": "NPY",
+      "posterShape": "square",
+      "description": "Canal paraguaio ao vivo. Agora (20:00–21:00): Telediario. A seguir (21:00): Fin de transmisión.",
+      "genres": [
+        "Paraguai",
+        "Ao vivo"
+      ],
+      "poster": "https://i.imgur.com/pUEkaiW.png",
+      "background": "https://i.imgur.com/pUEkaiW.png",
+      "logo": "https://i.imgur.com/pUEkaiW.png"
+    },
+    {
+      "id": "py-gen",
+      "type": "tv",
+      "name": "GEN",
+      "posterShape": "square",
+      "description": "Canal paraguaio ao vivo.",
+      "genres": [
+        "Paraguai",
+        "Ao vivo"
+      ],
+      "poster": "https://i.imgur.com/vEMnZF4.png",
+      "background": "https://i.imgur.com/vEMnZF4.png",
+      "logo": "https://i.imgur.com/vEMnZF4.png"
+    },
+    {
+      "id": "py-paraguaytv",
+      "type": "tv",
+      "name": "Paraguay TV",
+      "posterShape": "square",
+      "description": "Canal paraguaio ao vivo. Agora (20:00–21:00): Paraguay noticias - Edición central. A seguir (21:00): Duplex nacional.",
+      "genres": [
+        "Paraguai",
+        "Ao vivo"
+      ],
+      "poster": "https://i.imgur.com/fkK7i8g.png",
+      "background": "https://i.imgur.com/fkK7i8g.png",
+      "logo": "https://i.imgur.com/fkK7i8g.png"
+    },
+    {
+      "id": "py-nanduti",
+      "type": "tv",
+      "name": "Ñandutí",
+      "posterShape": "square",
+      "description": "Canal paraguaio ao vivo.",
+      "genres": [
+        "Paraguai",
+        "Ao vivo"
+      ],
+      "poster": "https://i.imgur.com/AsuVsLa.png",
+      "background": "https://i.imgur.com/AsuVsLa.png",
+      "logo": "https://i.imgur.com/AsuVsLa.png"
+    },
+    {
+      "id": "py-unicanal",
+      "type": "tv",
+      "name": "Unicanal",
+      "posterShape": "square",
+      "description": "Canal paraguaio ao vivo. Agora (19:00–21:00): El repasador. A seguir (21:00): Noticiero Central.",
+      "genres": [
+        "Paraguai",
+        "Ao vivo"
+      ],
+      "poster": "https://i.imgur.com/cgTD2TW.png",
+      "background": "https://i.imgur.com/cgTD2TW.png",
+      "logo": "https://i.imgur.com/cgTD2TW.png"
+    },
+    {
+      "id": "py-megatv",
+      "type": "tv",
+      "name": "Mega TV",
+      "posterShape": "square",
+      "description": "Canal paraguaio ao vivo.",
+      "genres": [
+        "Paraguai",
+        "Ao vivo"
+      ],
+      "poster": "https://i.imgur.com/CaA7l86.png",
+      "background": "https://i.imgur.com/CaA7l86.png",
+      "logo": "https://i.imgur.com/CaA7l86.png"
+    },
+    {
+      "id": "py-hei",
+      "type": "tv",
+      "name": "HEi Now",
+      "posterShape": "square",
+      "description": "Canal paraguaio ao vivo.",
+      "genres": [
+        "Paraguai",
+        "Ao vivo"
+      ],
+      "poster": "https://i.imgur.com/oMHiGRN.png",
+      "background": "https://i.imgur.com/oMHiGRN.png",
+      "logo": "https://i.imgur.com/oMHiGRN.png"
+    }
+  ]
+}

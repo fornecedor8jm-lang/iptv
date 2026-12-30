@@ -1,0 +1,200 @@
+{
+  "metas": [
+    {
+      "id": "br-tvbrasil",
+      "type": "tv",
+      "name": "TV Brasil",
+      "posterShape": "square",
+      "description": "Canal brasileiro ao vivo. Agora (20:30–21:00): Nova Amazônia. A seguir (21:00): Repórter Brasil Tarde.",
+      "genres": [
+        "Brasil",
+        "Ao vivo"
+      ],
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/TvBrasil2023.png/960px-TvBrasil2023.png",
+      "background": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/TvBrasil2023.png/960px-TvBrasil2023.png",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/TvBrasil2023.png/960px-TvBrasil2023.png"
+    },
+    {
+      "id": "br-tvcultura",
+      "type": "tv",
+      "name": "TV Cultura",
+      "posterShape": "square",
+      "description": "Canal brasileiro ao vivo. Agora (20:00–20:45): Jornal da Tarde. A seguir (20:45): Cocoricó na Cidade.",
+      "genres": [
+        "Brasil",
+        "Ao vivo"
+      ],
+      "poster": "https://i.ibb.co/nm0jXMM/cultura-3x.png",
+      "background": "https://i.ibb.co/nm0jXMM/cultura-3x.png",
+      "logo": "https://i.ibb.co/nm0jXMM/cultura-3x.png"
+    },
+    {
+      "id": "br-record",
+      "type": "tv",
+      "name": "Record",
+      "posterShape": "square",
+      "description": "Canal brasileiro ao vivo. Agora (20:30–23:30): Balanço Geral - SP. A seguir (23:30): Jesus.",
+      "genres": [
+        "Brasil",
+        "Ao vivo"
+      ],
+      "poster": "https://i.imgur.com/sz9gTTr.png",
+      "background": "https://i.imgur.com/sz9gTTr.png",
+      "logo": "https://i.imgur.com/sz9gTTr.png"
+    },
+    {
+      "id": "br-sbt",
+      "type": "tv",
+      "name": "SBT",
+      "posterShape": "square",
+      "description": "Canal brasileiro ao vivo. Agora (19:45–21:35): Reféns Na Ponte. A seguir (21:35): Frankenstein: Entre Anjos E Demônios.",
+      "genres": [
+        "Brasil",
+        "Ao vivo"
+      ],
+      "poster": "https://i.imgur.com/tc1ALuu.png",
+      "background": "https://i.imgur.com/tc1ALuu.png",
+      "logo": "https://i.imgur.com/tc1ALuu.png"
+    },
+    {
+      "id": "br-band",
+      "type": "tv",
+      "name": "Band",
+      "posterShape": "square",
+      "description": "Canal brasileiro ao vivo. Agora (20:00–21:25): Os Donos da Bola - Rio de Janeiro. A seguir (21:25): Notícias da Redação.",
+      "genres": [
+        "Brasil",
+        "Ao vivo"
+      ],
+      "poster": "https://i.imgur.com/1r5T6Pw.png",
+      "background": "https://i.imgur.com/1r5T6Pw.png",
+      "logo": "https://i.imgur.com/1r5T6Pw.png"
+    },
+    {
+      "id": "br-redetv",
+      "type": "tv",
+      "name": "RedeTV!",
+      "posterShape": "square",
+      "description": "Canal brasileiro ao vivo.",
+      "genres": [
+        "Brasil",
+        "Ao vivo"
+      ],
+      "poster": "https://yt3.googleusercontent.com/CTFU2P7tW43punwV3olirWyw_I5tKS1YzMe6JfeBmWw09ipCy_6GW2uE9EjX8T63pgLIsiJdBpA=s900-c-k-c0x00ffffff-no-rj",
+      "background": "https://yt3.googleusercontent.com/CTFU2P7tW43punwV3olirWyw_I5tKS1YzMe6JfeBmWw09ipCy_6GW2uE9EjX8T63pgLIsiJdBpA=s900-c-k-c0x00ffffff-no-rj",
+      "logo": "https://yt3.googleusercontent.com/CTFU2P7tW43punwV3olirWyw_I5tKS1YzMe6JfeBmWw09ipCy_6GW2uE9EjX8T63pgLIsiJdBpA=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "id": "br-tvgazeta",
+      "type": "tv",
+      "name": "TV Gazeta",
+      "posterShape": "square",
+      "description": "Canal brasileiro ao vivo. Agora (18:00–21:00): Igreja Universal. A seguir (21:00): Cozinha Amiga.",
+      "genres": [
+        "Brasil",
+        "Ao vivo"
+      ],
+      "poster": "https://i.imgur.com/0sksWse.png",
+      "background": "https://i.imgur.com/0sksWse.png",
+      "logo": "https://i.imgur.com/0sksWse.png"
+    },
+    {
+      "id": "br-futura",
+      "type": "tv",
+      "name": "Canal Futura",
+      "posterShape": "square",
+      "description": "Canal brasileiro ao vivo. Agora (20:30–21:00): Incluidos: Trabalhando Sem Preconceitos. A seguir (21:00): Brasil Da Paz.",
+      "genres": [
+        "Brasil",
+        "Ao vivo"
+      ],
+      "poster": "https://i.imgur.com/LgynEBC.png",
+      "background": "https://i.imgur.com/LgynEBC.png",
+      "logo": "https://i.imgur.com/LgynEBC.png"
+    },
+    {
+      "id": "br-tvaparecida",
+      "type": "tv",
+      "name": "TV Aparecida",
+      "posterShape": "square",
+      "description": "Canal brasileiro ao vivo. Agora (20:00–20:45): Missa de Aparecida - Santuário Nacional. A seguir (20:45): Devotos Mirins Show.",
+      "genres": [
+        "Brasil",
+        "Ao vivo"
+      ],
+      "poster": "https://i.imgur.com/kxrja0X.png",
+      "background": "https://i.imgur.com/kxrja0X.png",
+      "logo": "https://i.imgur.com/kxrja0X.png"
+    },
+    {
+      "id": "br-redevida",
+      "type": "tv",
+      "name": "Rede Vida",
+      "posterShape": "square",
+      "description": "Canal brasileiro ao vivo. Agora (20:30–22:30): Vida Melhor. A seguir (22:30): Novena Maria Passa à Frente.",
+      "genres": [
+        "Brasil",
+        "Ao vivo"
+      ],
+      "poster": "https://i.imgur.com/mP1qfp2.png",
+      "background": "https://i.imgur.com/mP1qfp2.png",
+      "logo": "https://i.imgur.com/mP1qfp2.png"
+    },
+    {
+      "id": "br-canalgov",
+      "type": "tv",
+      "name": "Canal Gov",
+      "posterShape": "square",
+      "description": "Canal brasileiro ao vivo.",
+      "genres": [
+        "Brasil",
+        "Ao vivo"
+      ],
+      "poster": "https://i.imgur.com/rHPY0Yv.png",
+      "background": "https://i.imgur.com/rHPY0Yv.png",
+      "logo": "https://i.imgur.com/rHPY0Yv.png"
+    },
+    {
+      "id": "br-tvcamara",
+      "type": "tv",
+      "name": "TV Câmara",
+      "posterShape": "square",
+      "description": "Canal brasileiro ao vivo. Agora (20:00–00:00): Programação TV Câmara. A seguir (00:00): Programação TV Câmara.",
+      "genres": [
+        "Brasil",
+        "Ao vivo"
+      ],
+      "poster": "https://i.imgur.com/Sdou1Ab.png",
+      "background": "https://i.imgur.com/Sdou1Ab.png",
+      "logo": "https://i.imgur.com/Sdou1Ab.png"
+    },
+    {
+      "id": "br-recordnews",
+      "type": "tv",
+      "name": "Record News",
+      "posterShape": "square",
+      "description": "Canal brasileiro ao vivo. Agora (20:30–22:00): Conexão Record News. A seguir (22:00): Conexão Record News.",
+      "genres": [
+        "Brasil",
+        "Ao vivo"
+      ],
+      "poster": "https://i.imgur.com/HZDRG0K.png",
+      "background": "https://i.imgur.com/HZDRG0K.png",
+      "logo": "https://i.imgur.com/HZDRG0K.png"
+    },
+    {
+      "id": "br-bandnews",
+      "type": "tv",
+      "name": "BandNews",
+      "posterShape": "square",
+      "description": "Canal brasileiro ao vivo. Agora (20:30–21:00): Resumo Bandnews. A seguir (21:00): Papo Reto.",
+      "genres": [
+        "Brasil",
+        "Ao vivo"
+      ],
+      "poster": "https://i.ibb.co/0jVZBFp/u8ya-iw-R-400x400.jpg",
+      "background": "https://i.ibb.co/0jVZBFp/u8ya-iw-R-400x400.jpg",
+      "logo": "https://i.ibb.co/0jVZBFp/u8ya-iw-R-400x400.jpg"
+    }
+  ]
+}

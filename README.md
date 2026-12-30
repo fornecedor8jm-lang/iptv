@@ -1,11 +1,16 @@
-# LPM TV Ao Vivo — Addon do Stremio
+# Canais PY & BR + LPM TV — Addon do Stremio/Nuvio
 
-Addon do Stremio para assistir à transmissão ao vivo da
-[LPM TV](https://lpmtv.com/live) (canal 10.4, Suriname).
+Addon com canais ao vivo do Paraguai e do Brasil tocando dentro do app,
+com guia de programação (EPG), mais a LPM TV (Suriname).
 
-Publicado com GitHub Pages. Para instalar, cole o endereço do
-`manifest.json` deste repositório na busca de addons do Stremio:
+- Streams públicos listados no [iptv-org](https://github.com/iptv-org/iptv)
+- EPG Paraguai: gatotv.com (fonte indicada pelo iptv-org/epg)
+- EPG Brasil: XMLTV público do epg.pw
+- Meta/stream são funções serverless (`api/`) que buscam o EPG na hora
+  da consulta; catálogos são estáticos.
+
+Para instalar, cole na busca de addons do Stremio/Nuvio:
 
 ```
-https://fornecedor8jm-lang.github.io/iptv/manifest.json
+https://iptv-five-olive.vercel.app/manifest.json
 ```

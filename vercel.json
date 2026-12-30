@@ -1,1 +1,35 @@
-{"headers":[{"headers":[{"key":"Access-Control-Allow-Origin","value":"*"}],"source":"/(.*)"}],"rewrites":[{"destination":"/catalog/tv/lpmtv-live.json","source":"/catalog/tv/lpmtv-live/search=:query.json"}]}
+{
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ]
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/catalog/tv/paraguai/search=:query.json",
+      "destination": "/catalog/tv/paraguai.json"
+    },
+    {
+      "source": "/catalog/tv/brasil/search=:query.json",
+      "destination": "/catalog/tv/brasil.json"
+    },
+    {
+      "source": "/catalog/tv/lpmtv-live/search=:query.json",
+      "destination": "/catalog/tv/lpmtv-live.json"
+    },
+    {
+      "source": "/meta/tv/:id.json",
+      "destination": "/api/meta?id=:id"
+    },
+    {
+      "source": "/stream/tv/:id.json",
+      "destination": "/api/stream?id=:id"
+    }
+  ]
+}

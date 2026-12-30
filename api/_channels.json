@@ -1,0 +1,832 @@
+{
+  "py-latele": {
+    "name": "Latele",
+    "country": "PY",
+    "logo": "https://i.imgur.com/Qcf6Qev.png",
+    "genres": [
+      "Paraguai",
+      "Ao vivo"
+    ],
+    "streams": [
+      {
+        "name": "Latele",
+        "title": "Ao vivo",
+        "url": "https://copacotf.desdeparaguay.net/latele/latele_py_alta/playlist.m3u8?admin=tvaccion",
+        "behaviorHints": {
+          "notWebReady": true,
+          "proxyHeaders": {
+            "request": {
+              "Referer": "https://www.latele.com.py/en-vivo"
+            }
+          }
+        }
+      }
+    ],
+    "epg": [
+      "gatotv",
+      "la_tele_paraguay"
+    ]
+  },
+  "py-telefuturo": {
+    "name": "Telefuturo",
+    "country": "PY",
+    "logo": "https://i.imgur.com/6lVrFvb.png",
+    "genres": [
+      "Paraguai",
+      "Ao vivo"
+    ],
+    "streams": [
+      {
+        "name": "Telefuturo",
+        "title": "Ao vivo: Bajo Presión (20:00–21:00) · opção 1",
+        "url": "https://copacotf.desdeparaguay.net/telefuturo/telefuturo_py_alta/playlist.m3u8",
+        "behaviorHints": {
+          "notWebReady": true,
+          "proxyHeaders": {
+            "request": {
+              "Referer": "https://www.telefuturo.com.py"
+            }
+          }
+        }
+      },
+      {
+        "name": "Telefuturo",
+        "title": "Ao vivo: Bajo Presión (20:00–21:00) · opção 2",
+        "url": "http://158.172.217.18:8000/play/a0ns/index.m3u8",
+        "behaviorHints": {
+          "notWebReady": true
+        }
+      }
+    ],
+    "epg": [
+      "gatotv",
+      "telefuturo"
+    ]
+  },
+  "py-snt": {
+    "name": "SNT",
+    "country": "PY",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/a/af/SNT_LOGO.jpg",
+    "genres": [
+      "Paraguai",
+      "Ao vivo"
+    ],
+    "streams": [
+      {
+        "name": "SNT",
+        "title": "Ao vivo: Suleimán (20:00–21:00) · opção 1",
+        "url": "https://tv.mitvparaguay.com/hls?device_id=dev-461bff6d-cacc-48ea-94b8-02271afb3525&id=snt",
+        "behaviorHints": {
+          "notWebReady": true
+        }
+      },
+      {
+        "name": "SNT",
+        "title": "Ao vivo: Suleimán (20:00–21:00) · opção 2",
+        "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/113.m3u8",
+        "behaviorHints": {
+          "notWebReady": true
+        }
+      }
+    ],
+    "epg": [
+      "gatotv",
+      "snt"
+    ]
+  },
+  "py-trece": {
+    "name": "Trece",
+    "country": "PY",
+    "logo": "https://i.imgur.com/cgIv5QK.png",
+    "genres": [
+      "Paraguai",
+      "Ao vivo"
+    ],
+    "streams": [
+      {
+        "name": "Trece",
+        "title": "Ao vivo: El noticiero - Tercera edición (20:30–21:00) · opção 1",
+        "url": "https://tv.mitvparaguay.com/hls?id=trece&type=hls",
+        "behaviorHints": {
+          "notWebReady": true
+        }
+      },
+      {
+        "name": "Trece",
+        "title": "Ao vivo: El noticiero - Tercera edición (20:30–21:00) · opção 2",
+        "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/82.m3u8",
+        "behaviorHints": {
+          "notWebReady": true
+        }
+      }
+    ],
+    "epg": [
+      "gatotv",
+      "13_de_paraguay"
+    ]
+  },
+  "py-america": {
+    "name": "América Paraguay",
+    "country": "PY",
+    "logo": "https://i.imgur.com/0COKxet.png",
+    "genres": [
+      "Paraguai",
+      "Ao vivo"
+    ],
+    "streams": [
+      {
+        "name": "América Paraguay",
+        "title": "Ao vivo · opção 1",
+        "url": "https://america-live.argosworkspace.com/america/index.m3u8",
+        "behaviorHints": {
+          "notWebReady": true
+        }
+      },
+      {
+        "name": "América Paraguay",
+        "title": "Ao vivo · opção 2",
+        "url": "https://tv.mitvparaguay.com/hls?id=americatv&type=hls",
+        "behaviorHints": {
+          "notWebReady": true
+        }
+      },
+      {
+        "name": "América Paraguay",
+        "title": "Ao vivo · opção 3",
+        "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/83.m3u8",
+        "behaviorHints": {
+          "notWebReady": true
+        }
+      }
+    ],
+    "epg": null
+  },
+  "py-paravision": {
+    "name": "Paravisión",
+    "country": "PY",
+    "logo": "https://i.imgur.com/yd9Dw2G.png",
+    "genres": [
+      "Paraguai",
+      "Ao vivo"
+    ],
+    "streams": [
+      {
+        "name": "Paravisión",
+        "title": "Ao vivo: Fear Factor (20:00–21:00) · opção 1",
+        "url": "http://45.170.130.224:8000/play/a032/index.m3u8?hls",
+        "behaviorHints": {
+          "notWebReady": true
+        }
+      },
+      {
+        "name": "Paravisión",
+        "title": "Ao vivo: Fear Factor (20:00–21:00) · opção 2",
+        "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/120.m3u8",
+        "behaviorHints": {
+          "notWebReady": true
+        }
+      }
+    ],
+    "epg": [
+      "gatotv",
+      "paravision"
+    ]
+  },
+  "py-npy": {
+    "name": "NPY",
+    "country": "PY",
+    "logo": "https://i.imgur.com/pUEkaiW.png",
+    "genres": [
+      "Paraguai",
+      "Ao vivo"
+    ],
+    "streams": [
+      {
+        "name": "NPY",
+        "title": "Ao vivo: Telediario (20:00–21:00)",
+        "url": "https://copacogen.desdeparaguay.net/npy/npy_py_alta/playlist.m3u8?admin=tvaccion",
+        "behaviorHints": {
+          "notWebReady": true,
+          "proxyHeaders": {
+            "request": {
+              "Referer": "https://www.npy.com.py/"
+            }
+          }
+        }
+      }
+    ],
+    "epg": [
+      "gatotv",
+      "noticias_py"
+    ]
+  },
+  "py-gen": {
+    "name": "GEN",
+    "country": "PY",
+    "logo": "https://i.imgur.com/vEMnZF4.png",
+    "genres": [
+      "Paraguai",
+      "Ao vivo"
+    ],
+    "streams": [
+      {
+        "name": "GEN",
+        "title": "Ao vivo",
+        "url": "https://tv.mitvparaguay.com/hls?origin=https%3A//www.gen.com.py&referer=https%3A//gentv.desdepylabs.com/External/gentv&type=hls&url=https%3A%2F%2Fcopacogen.desdeparaguay.net%2Fgentv%2Fgentv_py_baja%2Fchunklist_w2016222336.m3u8%3Fk%3D6de8e821fe4afa30bafdeab37d3d09300b830f37e1c3a1499ce23c9220df2ba8%26exp%3D1794402945",
+        "behaviorHints": {
+          "notWebReady": true,
+          "proxyHeaders": {
+            "request": {
+              "Referer": "https%3A//gentv.desdepylabs.com/External/gentv"
+            }
+          }
+        }
+      }
+    ],
+    "epg": null
+  },
+  "py-paraguaytv": {
+    "name": "Paraguay TV",
+    "country": "PY",
+    "logo": "https://i.imgur.com/fkK7i8g.png",
+    "genres": [
+      "Paraguai",
+      "Ao vivo"
+    ],
+    "streams": [
+      {
+        "name": "Paraguay TV",
+        "title": "Ao vivo: Paraguay noticias - Edición central (20:00–21:00)",
+        "url": "https://stream.paraguaytv.gov.py/memfs/bbe36fed-9b49-4d1d-adaa-4bd6d1b2e386.m3u8",
+        "behaviorHints": {
+          "notWebReady": true
+        }
+      }
+    ],
+    "epg": [
+      "gatotv",
+      "paraguay_tv"
+    ]
+  },
+  "py-nanduti": {
+    "name": "Ñandutí",
+    "country": "PY",
+    "logo": "https://i.imgur.com/AsuVsLa.png",
+    "genres": [
+      "Paraguai",
+      "Ao vivo"
+    ],
+    "streams": [
+      {
+        "name": "Ñandutí",
+        "title": "Ao vivo · opção 1",
+        "url": "https://nanduti.b-cdn.net/Source.m3u8",
+        "behaviorHints": {
+          "notWebReady": true,
+          "proxyHeaders": {
+            "request": {
+              "Referer": "https://nanduti.com.py/nanduti-tv"
+            }
+          }
+        }
+      },
+      {
+        "name": "Ñandutí",
+        "title": "Ao vivo · opção 2",
+        "url": "https://nanduti.b-cdn.net/720p.m3u8",
+        "behaviorHints": {
+          "notWebReady": true
+        }
+      }
+    ],
+    "epg": null
+  },
+  "py-unicanal": {
+    "name": "Unicanal",
+    "country": "PY",
+    "logo": "https://i.imgur.com/cgTD2TW.png",
+    "genres": [
+      "Paraguai",
+      "Ao vivo"
+    ],
+    "streams": [
+      {
+        "name": "Unicanal",
+        "title": "Ao vivo: El repasador (19:00–21:00)",
+        "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/72.m3u8",
+        "behaviorHints": {
+          "notWebReady": true
+        }
+      }
+    ],
+    "epg": [
+      "gatotv",
+      "unicanal"
+    ]
+  },
+  "py-megatv": {
+    "name": "Mega TV",
+    "country": "PY",
+    "logo": "https://i.imgur.com/CaA7l86.png",
+    "genres": [
+      "Paraguai",
+      "Ao vivo"
+    ],
+    "streams": [
+      {
+        "name": "Mega TV",
+        "title": "Ao vivo",
+        "url": "https://www.desde-paraguay.com/mega.m3u8",
+        "behaviorHints": {
+          "notWebReady": true
+        }
+      }
+    ],
+    "epg": null
+  },
+  "py-hei": {
+    "name": "HEi Now",
+    "country": "PY",
+    "logo": "https://i.imgur.com/oMHiGRN.png",
+    "genres": [
+      "Paraguai",
+      "Ao vivo"
+    ],
+    "streams": [
+      {
+        "name": "HEi Now",
+        "title": "Ao vivo",
+        "url": "https://copacogen.desdeparaguay.net/heitv/heitv_py_alta/playlist.m3u8?admin=nacion",
+        "behaviorHints": {
+          "notWebReady": true,
+          "proxyHeaders": {
+            "request": {
+              "Referer": "https://www.heinow.com.py/"
+            }
+          }
+        }
+      }
+    ],
+    "epg": null
+  },
+  "br-tvbrasil": {
+    "name": "TV Brasil",
+    "country": "BR",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/TvBrasil2023.png/960px-TvBrasil2023.png",
+    "genres": [
+      "Brasil",
+      "Ao vivo"
+    ],
+    "streams": [
+      {
+        "name": "TV Brasil",
+        "title": "Ao vivo: Nova Amazônia (20:30–21:00) · opção 1",
+        "url": "https://cdn-6.nxplay.com.br/TV_BRASIL/index.m3u8",
+        "behaviorHints": {
+          "notWebReady": true
+        }
+      },
+      {
+        "name": "TV Brasil",
+        "title": "Ao vivo: Nova Amazônia (20:30–21:00) · opção 2",
+        "url": "https://tvbrasil-stream.ebc.com.br/index.m3u8",
+        "behaviorHints": {
+          "notWebReady": true
+        }
+      },
+      {
+        "name": "TV Brasil",
+        "title": "Ao vivo: Nova Amazônia (20:30–21:00) · opção 3",
+        "url": "http://45.177.114.115/TV_BRASIL/index.m3u8",
+        "behaviorHints": {
+          "notWebReady": true
+        }
+      }
+    ],
+    "epg": [
+      "epgpw",
+      "523339"
+    ]
+  },
+  "br-tvcultura": {
+    "name": "TV Cultura",
+    "country": "BR",
+    "logo": "https://i.ibb.co/nm0jXMM/cultura-3x.png",
+    "genres": [
+      "Brasil",
+      "Ao vivo"
+    ],
+    "streams": [
+      {
+        "name": "TV Cultura",
+        "title": "Ao vivo: Jornal da Tarde (20:00–20:45) · opção 1",
+        "url": "https://v-us-01.wisestream.io/memfs/e8740862-7a1f-45f3-acb2-4f357e144059.m3u8",
+        "behaviorHints": {
+          "notWebReady": true
+        }
+      },
+      {
+        "name": "TV Cultura",
+        "title": "Ao vivo: Jornal da Tarde (20:00–20:45) · opção 2",
+        "url": "https://cdn-5.nxplay.com.br/TV_CULTURA/index.m3u8",
+        "behaviorHints": {
+          "notWebReady": true
+        }
+      },
+      {
+        "name": "TV Cultura",
+        "title": "Ao vivo: Jornal da Tarde (20:00–20:45) · opção 3",
+        "url": "https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8",
+        "behaviorHints": {
+          "notWebReady": true
+        }
+      }
+    ],
+    "epg": [
+      "epgpw",
+      "523305"
+    ]
+  },
+  "br-record": {
+    "name": "Record",
+    "country": "BR",
+    "logo": "https://i.imgur.com/sz9gTTr.png",
+    "genres": [
+      "Brasil",
+      "Ao vivo"
+    ],
+    "streams": [
+      {
+        "name": "Record",
+        "title": "Ao vivo: Balanço Geral - SP (20:30–23:30) · opção 1",
+        "url": "https://media.cdntvms.com.br/record_nacional_sat/index.m3u8",
+        "behaviorHints": {
+          "notWebReady": true
+        }
+      },
+      {
+        "name": "Record",
+        "title": "Ao vivo: Balanço Geral - SP (20:30–23:30) · opção 2",
+        "url": "https://cdn.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/chunklist.m3u8",
+        "behaviorHints": {
+          "notWebReady": true
+        }
+      },
+      {
+        "name": "Record",
+        "title": "Ao vivo: Balanço Geral - SP (20:30–23:30) · opção 3",
+        "url": "http://170.84.165.204/Record_HD/index.m3u8",
+        "behaviorHints": {
+          "notWebReady": true
+        }
+      }
+    ],
+    "epg": [
+      "epgpw",
+      "523282"
+    ]
+  },
+  "br-sbt": {
+    "name": "SBT",
+    "country": "BR",
+    "logo": "https://i.imgur.com/tc1ALuu.png",
+    "genres": [
+      "Brasil",
+      "Ao vivo"
+    ],
+    "streams": [
+      {
+        "name": "SBT",
+        "title": "Ao vivo: Reféns Na Ponte (19:45–21:35) · opção 1",
+        "url": "https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/chunklist.m3u8",
+        "behaviorHints": {
+          "notWebReady": true
+        }
+      },
+      {
+        "name": "SBT",
+        "title": "Ao vivo: Reféns Na Ponte (19:45–21:35) · opção 2",
+        "url": "https://sbt.cdnsimba.com.br/bpk-tv/SBTrj/default/index.m3u8",
+        "behaviorHints": {
+          "notWebReady": true
+        }
+      },
+      {
+        "name": "SBT",
+        "title": "Ao vivo: Reféns Na Ponte (19:45–21:35) · opção 3",
+        "url": "https://6836041ea1117.streamlock.net/cverde/cverde/playlist.m3u8",
+        "behaviorHints": {
+          "notWebReady": true
+        }
+      }
+    ],
+    "epg": [
+      "epgpw",
+      "523293"
+    ]
+  },
+  "br-band": {
+    "name": "Band",
+    "country": "BR",
+    "logo": "https://i.imgur.com/1r5T6Pw.png",
+    "genres": [
+      "Brasil",
+      "Ao vivo"
+    ],
+    "streams": [
+      {
+        "name": "Band",
+        "title": "Ao vivo: Os Donos da Bola - Rio de Janeiro (20:00–21:25) · opção 1",
+        "url": "https://media.cdntvms.com.br/band_sat/index.m3u8",
+        "behaviorHints": {
+          "notWebReady": true
+        }
+      },
+      {
+        "name": "Band",
+        "title": "Ao vivo: Os Donos da Bola - Rio de Janeiro (20:00–21:25) · opção 2",
+        "url": "http://170.84.165.204/BAND_HD/index.m3u8",
+        "behaviorHints": {
+          "notWebReady": true
+        }
+      }
+    ],
+    "epg": [
+      "epgpw",
+      "523315"
+    ]
+  },
+  "br-redetv": {
+    "name": "RedeTV!",
+    "country": "BR",
+    "logo": "https://yt3.googleusercontent.com/CTFU2P7tW43punwV3olirWyw_I5tKS1YzMe6JfeBmWw09ipCy_6GW2uE9EjX8T63pgLIsiJdBpA=s900-c-k-c0x00ffffff-no-rj",
+    "genres": [
+      "Brasil",
+      "Ao vivo"
+    ],
+    "streams": [
+      {
+        "name": "RedeTV!",
+        "title": "Ao vivo · opção 1",
+        "url": "https://hls.brasilstream.com.br/live/redetv/redetv/playlist.m3u8",
+        "behaviorHints": {
+          "notWebReady": true
+        }
+      },
+      {
+        "name": "RedeTV!",
+        "title": "Ao vivo · opção 2",
+        "url": "http://170.83.16.50/REDE_TV/index.m3u8",
+        "behaviorHints": {
+          "notWebReady": true
+        }
+      }
+    ],
+    "epg": null
+  },
+  "br-tvgazeta": {
+    "name": "TV Gazeta",
+    "country": "BR",
+    "logo": "https://i.imgur.com/0sksWse.png",
+    "genres": [
+      "Brasil",
+      "Ao vivo"
+    ],
+    "streams": [
+      {
+        "name": "TV Gazeta",
+        "title": "Ao vivo: Igreja Universal (18:00–21:00) · opção 1",
+        "url": "https://tv.nuvemplay.live/hls/40gtv/stream.m3u8",
+        "behaviorHints": {
+          "notWebReady": true
+        }
+      },
+      {
+        "name": "TV Gazeta",
+        "title": "Ao vivo: Igreja Universal (18:00–21:00) · opção 2",
+        "url": "http://186.219.52.187/gazeta/index.m3u8",
+        "behaviorHints": {
+          "notWebReady": true
+        }
+      }
+    ],
+    "epg": [
+      "epgpw",
+      "523302"
+    ]
+  },
+  "br-futura": {
+    "name": "Canal Futura",
+    "country": "BR",
+    "logo": "https://i.imgur.com/LgynEBC.png",
+    "genres": [
+      "Brasil",
+      "Ao vivo"
+    ],
+    "streams": [
+      {
+        "name": "Canal Futura",
+        "title": "Ao vivo: Incluidos: Trabalhando Sem Preconceitos (20:30–21:00) · opção 1",
+        "url": "http://170.83.16.50/FUTURA/index.m3u8",
+        "behaviorHints": {
+          "notWebReady": true
+        }
+      },
+      {
+        "name": "Canal Futura",
+        "title": "Ao vivo: Incluidos: Trabalhando Sem Preconceitos (20:30–21:00) · opção 2",
+        "url": "http://186.219.52.187/futura/index.m3u8",
+        "behaviorHints": {
+          "notWebReady": true
+        }
+      }
+    ],
+    "epg": [
+      "epgpw",
+      "523343"
+    ]
+  },
+  "br-tvaparecida": {
+    "name": "TV Aparecida",
+    "country": "BR",
+    "logo": "https://i.imgur.com/kxrja0X.png",
+    "genres": [
+      "Brasil",
+      "Ao vivo"
+    ],
+    "streams": [
+      {
+        "name": "TV Aparecida",
+        "title": "Ao vivo: Missa de Aparecida - Santuário Nacional (20:00–20:45) · opção 1",
+        "url": "https://cdn.jmvstream.com/w/LVW-9716/LVW9716_HbtQtezcaw/playlist.m3u8",
+        "behaviorHints": {
+          "notWebReady": true
+        }
+      },
+      {
+        "name": "TV Aparecida",
+        "title": "Ao vivo: Missa de Aparecida - Santuário Nacional (20:00–20:45) · opção 2",
+        "url": "http://45.177.114.115/TV_APARECIDA_HD/index.m3u8",
+        "behaviorHints": {
+          "notWebReady": true
+        }
+      }
+    ],
+    "epg": [
+      "epgpw",
+      "523345"
+    ]
+  },
+  "br-redevida": {
+    "name": "Rede Vida",
+    "country": "BR",
+    "logo": "https://i.imgur.com/mP1qfp2.png",
+    "genres": [
+      "Brasil",
+      "Ao vivo"
+    ],
+    "streams": [
+      {
+        "name": "Rede Vida",
+        "title": "Ao vivo: Vida Melhor (20:30–22:30) · opção 1",
+        "url": "https://cdn-5.nxplay.com.br/REDE_VIDA/index.m3u8",
+        "behaviorHints": {
+          "notWebReady": true
+        }
+      },
+      {
+        "name": "Rede Vida",
+        "title": "Ao vivo: Vida Melhor (20:30–22:30) · opção 2",
+        "url": "http://46.151.196.223:14244",
+        "behaviorHints": {
+          "notWebReady": true
+        }
+      }
+    ],
+    "epg": [
+      "epgpw",
+      "523337"
+    ]
+  },
+  "br-canalgov": {
+    "name": "Canal Gov",
+    "country": "BR",
+    "logo": "https://i.imgur.com/rHPY0Yv.png",
+    "genres": [
+      "Brasil",
+      "Ao vivo"
+    ],
+    "streams": [
+      {
+        "name": "Canal Gov",
+        "title": "Ao vivo · opção 1",
+        "url": "https://canalgov-stream.ebc.com.br/index.m3u8",
+        "behaviorHints": {
+          "notWebReady": true
+        }
+      },
+      {
+        "name": "Canal Gov",
+        "title": "Ao vivo · opção 2",
+        "url": "http://45.177.114.115/TV_BRASIL_2/index.m3u8",
+        "behaviorHints": {
+          "notWebReady": true
+        }
+      }
+    ],
+    "epg": null
+  },
+  "br-tvcamara": {
+    "name": "TV Câmara",
+    "country": "BR",
+    "logo": "https://i.imgur.com/Sdou1Ab.png",
+    "genres": [
+      "Brasil",
+      "Ao vivo"
+    ],
+    "streams": [
+      {
+        "name": "TV Câmara",
+        "title": "Ao vivo: Programação TV Câmara (20:00–00:00) · opção 1",
+        "url": "https://stream3.camara.gov.br/tv1/manifest.m3u8",
+        "behaviorHints": {
+          "notWebReady": true
+        }
+      },
+      {
+        "name": "TV Câmara",
+        "title": "Ao vivo: Programação TV Câmara (20:00–00:00) · opção 2",
+        "url": "http://186.219.52.187/tv_camara/index.m3u8",
+        "behaviorHints": {
+          "notWebReady": true
+        }
+      }
+    ],
+    "epg": [
+      "epgpw",
+      "591849"
+    ]
+  },
+  "br-recordnews": {
+    "name": "Record News",
+    "country": "BR",
+    "logo": "https://i.imgur.com/HZDRG0K.png",
+    "genres": [
+      "Brasil",
+      "Ao vivo"
+    ],
+    "streams": [
+      {
+        "name": "Record News",
+        "title": "Ao vivo: Conexão Record News (20:30–22:00) · opção 1",
+        "url": "https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8",
+        "behaviorHints": {
+          "notWebReady": true
+        }
+      },
+      {
+        "name": "Record News",
+        "title": "Ao vivo: Conexão Record News (20:30–22:00) · opção 2",
+        "url": "http://45.177.114.115/RECORD_NEWS/index.m3u8",
+        "behaviorHints": {
+          "notWebReady": true
+        }
+      }
+    ],
+    "epg": [
+      "epgpw",
+      "523352"
+    ]
+  },
+  "br-bandnews": {
+    "name": "BandNews",
+    "country": "BR",
+    "logo": "https://i.ibb.co/0jVZBFp/u8ya-iw-R-400x400.jpg",
+    "genres": [
+      "Brasil",
+      "Ao vivo"
+    ],
+    "streams": [
+      {
+        "name": "BandNews",
+        "title": "Ao vivo: Resumo Bandnews (20:30–21:00) · opção 1",
+        "url": "https://cdn-5.nxplay.com.br/BAND_NEWS/index.m3u8",
+        "behaviorHints": {
+          "notWebReady": true
+        }
+      },
+      {
+        "name": "BandNews",
+        "title": "Ao vivo: Resumo Bandnews (20:30–21:00) · opção 2",
+        "url": "http://45.177.114.115/BAND_NEWS/index.m3u8",
+        "behaviorHints": {
+          "notWebReady": true
+        }
+      }
+    ],
+    "epg": [
+      "epgpw",
+      "523314"
+    ]
+  }
+}
