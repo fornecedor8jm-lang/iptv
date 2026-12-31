@@ -1,4 +1,11 @@
 {
+  "functions": {
+    "api/*.js": {
+      "regions": [
+        "gru1"
+      ]
+    }
+  },
   "headers": [
     {
       "source": "/(.*)",
@@ -30,13 +37,10 @@
     {
       "source": "/stream/tv/:id.json",
       "destination": "/api/stream?id=:id"
+    },
+    {
+      "source": "/hls/:id.m3u8",
+      "destination": "/api/hls?id=:id"
     }
-  ],
-  "functions": {
-    "api/*.js": {
-      "regions": [
-        "gru1"
-      ]
-    }
-  }
+  ]
 }

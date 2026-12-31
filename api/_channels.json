@@ -11,7 +11,7 @@
       {
         "name": "Latele",
         "title": "Ao vivo",
-        "url": "https://tv.mitvparaguay.com/hls?id=latele&type=hls",
+        "url": "https://iptv-five-olive.vercel.app/hls/py-latele.m3u8",
         "behaviorHints": {
           "notWebReady": true
         }
@@ -47,7 +47,7 @@
       {
         "name": "Telefuturo",
         "title": "Ao vivo",
-        "url": "https://tv.mitvparaguay.com/hls?id=telefuturo&type=hls",
+        "url": "https://iptv-five-olive.vercel.app/hls/py-telefuturo.m3u8",
         "behaviorHints": {
           "notWebReady": true
         }
@@ -91,7 +91,7 @@
       {
         "name": "SNT",
         "title": "Ao vivo",
-        "url": "https://tv.mitvparaguay.com/hls?id=snt&type=hls",
+        "url": "https://iptv-five-olive.vercel.app/hls/py-snt.m3u8",
         "behaviorHints": {
           "notWebReady": true
         }
@@ -220,7 +220,7 @@
       {
         "name": "NPY",
         "title": "Ao vivo",
-        "url": "https://tv.mitvparaguay.com/hls?id=npy&type=hls",
+        "url": "https://iptv-five-olive.vercel.app/hls/py-npy.m3u8",
         "behaviorHints": {
           "notWebReady": true
         }
@@ -337,7 +337,7 @@
       {
         "name": "Unicanal",
         "title": "Ao vivo",
-        "url": "https://tv.mitvparaguay.com/hls?id=unicanal&type=hls",
+        "url": "https://iptv-five-olive.vercel.app/hls/py-unicanal.m3u8",
         "behaviorHints": {
           "notWebReady": true
         }
