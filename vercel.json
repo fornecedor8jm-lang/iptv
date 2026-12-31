@@ -19,6 +19,14 @@
   ],
   "rewrites": [
     {
+      "source": "/m3u-addon/:path*",
+      "destination": "/api/m3u?__path=:path*"
+    },
+    {
+      "source": "/m3u-addon",
+      "destination": "/api/m3u?__path="
+    },
+    {
       "source": "/catalog/tv/paraguai/search=:query.json",
       "destination": "/catalog/tv/paraguai.json"
     },
