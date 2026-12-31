@@ -74,7 +74,9 @@ async function epgEpgpw(channelId) {
       const desc = (m[6].match(/<desc[^>]*>([^<]*)<\/desc>/) || [])[1] || "";
       (byChannel[m[1]] = byChannel[m[1]] || []).push({
         title: unescapeHtml(title), desc: unescapeHtml(desc),
-        start: parse(m[2], m[3]), stop: parse(m[4], m[5]),
+        // epg.pw rotula +0000 mas os horarios vem deslocados +8h (conferido
+        // com a grade real da TV Cultura em 2026-12-30); corrigir aqui.
+        start: parse(m[2], m[3]) - 8 * 3600e3, stop: parse(m[4], m[5]) - 8 * 3600e3,
       });
     }
     epgpwCache = { at: Date.now(), byChannel };
