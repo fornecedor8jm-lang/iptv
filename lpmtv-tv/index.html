@@ -35,20 +35,6 @@
   /* Some sozinho com o player aberto; qualquer tecla do controle traz de volta. */
   #voltar.oculto { opacity:0; pointer-events:none; border-color:transparent;
     box-shadow:none; transform:none; }
-  #epg { position:fixed; inset:0; z-index:5; display:none;
-    background:rgba(3,10,24,.96); padding:5vh 5vw; }
-  #epg.ativo { display:block; }
-  #epg h2 { font-size:clamp(26px,3.2vw,52px); margin:0 0 .4em; }
-  #epg .fuso { opacity:.75; font-size:clamp(14px,1.3vw,22px); margin:0 0 2vh; }
-  #epg-corpo { display:flex; gap:3vw; }
-  #epg-dias { display:flex; flex-direction:column; gap:1vh; min-width:26vw; }
-  #epg-dias button { font-size:clamp(16px,1.7vw,28px); text-align:left;
-    background:rgba(255,255,255,.12); padding:.55em 1em; }
-  #epg-dias button.selecionado { background:#e63946; }
-  #epg-grade { flex:1; font-size:clamp(18px,2vw,32px); line-height:1.5;
-    background:rgba(255,255,255,.07); border-radius:18px; padding:3vh 3vw; }
-  #agora { font-size:clamp(15px,1.5vw,24px); opacity:.92; margin:0;
-    background:rgba(255,255,255,.1); border-radius:14px; padding:.6em 1.2em; }
 </style>
 </head>
 <body>
@@ -57,10 +43,8 @@
   <span class="live">● AO VIVO</span>
   <h1>LPM TV</h1>
   <p class="sub">Canal 10.4 — transmissão oficial</p>
-  <p id="agora">Agora: transmissão ao vivo · A seguir: grade não publicada pelo canal</p>
   <nav>
     <button id="assistir" autofocus>▶ Assistir ao vivo</button>
-    <button id="guia" class="secundario">Guia (EPG)</button>
   </nav>
   <p class="dica">Use as setas do controle e aperte OK</p>
 </main>
@@ -72,14 +56,6 @@
   <button id="voltar">← Voltar</button>
 </section>
 
-<section id="epg" aria-label="Guia de programação">
-  <h2>Guia de programação — últimos 7 dias</h2>
-  <p class="fuso">Horários de Brasília (America/Sao_Paulo) · setas ↑↓ trocam o dia · Voltar fecha</p>
-  <div id="epg-corpo">
-    <div id="epg-dias"></div>
-    <div id="epg-grade"></div>
-  </div>
-</section>
 
 <script>
   // Player oficial incorporado no site https://lpmtv.com/live
@@ -87,7 +63,7 @@
   var menu = document.getElementById("menu");
   var palco = document.getElementById("palco");
   var player = document.getElementById("player");
-  var botoes = [document.getElementById("assistir"), document.getElementById("guia")];
+  var botoes = [document.getElementById("assistir")];
   var voltar = document.getElementById("voltar");
   var foco = 0;
   var timerVoltar = null;
@@ -133,19 +109,9 @@
 
   document.addEventListener("keydown", function (e) {
     var k = e.key;
-    if (epg.classList.contains("ativo")) {
-      e.preventDefault();
-      if (k === "Escape" || k === "Backspace" || k === "GoBack" || k === "BrowserBack") fecharEpg();
-      else if (k === "ArrowDown" || k === "ArrowRight") { diaSel = Math.min(6, diaSel + 1); renderEpg(); }
-      else if (k === "ArrowUp" || k === "ArrowLeft") { diaSel = Math.max(0, diaSel - 1); renderEpg(); }
-      else if (epgDoPlayer) { clearTimeout(timerEpg); timerEpg = setTimeout(fecharEpg, 20000); }
-      return;
-    }
     if (palco.classList.contains("ativo")) {
       if (k === "Escape" || k === "Backspace" || k === "GoBack" || k === "BrowserBack") {
         e.preventDefault(); sair();
-      } else if (k === "Guide" || k === "TVGuide" || k === "g" || k === "G") {
-        e.preventDefault(); abrirEpg(true);
       } else {
         mostrarVoltar();
       }
@@ -158,67 +124,7 @@
     }
   });
 
-  // ---- EPG ----
-  // Fonte pesquisada em 2026-12-31: o canal não publica grade pública
-  // (lpmtv.com sem página de programação; Dagblad Suriname lista ABC/RBN/
-  // STVS/ATV, sem a LPM; diretórios sem grade). Nada é inventado: quando
-  // houver fonte, basta preencher EPG_PROGRAMAS com {inicio, fim, titulo}
-  // em ISO com fuso e a grade/Agora/A seguir passam a mostrar de verdade.
-  var EPG_PROGRAMAS = [];
-  var epg = document.getElementById("epg");
-  var epgDias = document.getElementById("epg-dias");
-  var epgGrade = document.getElementById("epg-grade");
-  var diaSel = 0, timerEpg = null, epgDoPlayer = false;
-  function diaSP(offset) {
-    var d = new Date(Date.now() - offset * 86400000);
-    return d.toLocaleDateString("pt-BR", { timeZone: "America/Sao_Paulo",
-      weekday: "short", day: "2-digit", month: "2-digit" });
-  }
-  function chaveDiaSP(offset) {
-    return new Date(Date.now() - offset * 86400000)
-      .toLocaleDateString("en-CA", { timeZone: "America/Sao_Paulo" });
-  }
-  function renderEpg() {
-    epgDias.innerHTML = "";
-    for (var i = 0; i < 7; i++) {
-      (function (i) {
-        var b = document.createElement("button");
-        b.textContent = (i === 0 ? "Hoje · " : i === 1 ? "Ontem · " : "") + diaSP(i);
-        if (i === diaSel) b.className = "selecionado";
-        b.addEventListener("click", function () { diaSel = i; renderEpg(); });
-        epgDias.appendChild(b);
-      })(i);
-    }
-    var chave = chaveDiaSP(diaSel);
-    var doDia = EPG_PROGRAMAS.filter(function (pr) {
-      return new Date(pr.inicio).toLocaleDateString("en-CA",
-        { timeZone: "America/Sao_Paulo" }) === chave;
-    });
-    if (!doDia.length) {
-      epgGrade.innerHTML = "<strong>Grade não disponível</strong><br>" +
-        "A LPM TV não publica a programação deste dia em fonte pública, " +
-        "então não mostramos programas inventados.<br><br>" +
-        "Agora: transmissão ao vivo do Canal 10.4.";
-    } else {
-      epgGrade.innerHTML = doDia.map(function (pr) {
-        var h = new Date(pr.inicio).toLocaleTimeString("pt-BR",
-          { timeZone: "America/Sao_Paulo", hour: "2-digit", minute: "2-digit" });
-        return h + " — " + pr.titulo;
-      }).join("<br>");
-    }
-  }
-  function abrirEpg(doPlayer) {
-    epgDoPlayer = !!doPlayer; diaSel = 0; renderEpg();
-    epg.classList.add("ativo");
-    clearTimeout(timerEpg);
-    if (epgDoPlayer) timerEpg = setTimeout(fecharEpg, 20000);
-  }
-  function fecharEpg() {
-    clearTimeout(timerEpg); epg.classList.remove("ativo");
-    if (epgDoPlayer && palco.classList.contains("ativo")) mostrarVoltar();
-    else focar(1);
-  }
-  document.getElementById("guia").addEventListener("click", function () { abrirEpg(false); });
+
   focar(0);
 </script>
 </body>
