@@ -11,6 +11,14 @@
       {
         "name": "Latele",
         "title": "Ao vivo",
+        "url": "https://tv.mitvparaguay.com/hls?id=latele&type=hls",
+        "behaviorHints": {
+          "notWebReady": true
+        }
+      },
+      {
+        "name": "Latele",
+        "title": "Ao vivo: Telenoche Noticias (20:30–22:00)",
         "url": "https://copacotf.desdeparaguay.net/latele/latele_py_alta/playlist.m3u8?admin=tvaccion",
         "behaviorHints": {
           "notWebReady": true,
@@ -38,7 +46,15 @@
     "streams": [
       {
         "name": "Telefuturo",
-        "title": "Ao vivo: Bajo Presión (20:00–21:00) · opção 1",
+        "title": "Ao vivo",
+        "url": "https://tv.mitvparaguay.com/hls?id=telefuturo&type=hls",
+        "behaviorHints": {
+          "notWebReady": true
+        }
+      },
+      {
+        "name": "Telefuturo",
+        "title": "Ao vivo: Telediario (19:00–21:00) · opção 1",
         "url": "https://copacotf.desdeparaguay.net/telefuturo/telefuturo_py_alta/playlist.m3u8",
         "behaviorHints": {
           "notWebReady": true,
@@ -51,7 +67,7 @@
       },
       {
         "name": "Telefuturo",
-        "title": "Ao vivo: Bajo Presión (20:00–21:00) · opção 2",
+        "title": "Ao vivo: Telediario (19:00–21:00) · opção 2",
         "url": "http://158.172.217.18:8000/play/a0ns/index.m3u8",
         "behaviorHints": {
           "notWebReady": true
@@ -74,15 +90,15 @@
     "streams": [
       {
         "name": "SNT",
-        "title": "Ao vivo: Suleimán (20:00–21:00) · opção 1",
-        "url": "https://tv.mitvparaguay.com/hls?device_id=dev-461bff6d-cacc-48ea-94b8-02271afb3525&id=snt",
+        "title": "Ao vivo",
+        "url": "https://tv.mitvparaguay.com/hls?id=snt&type=hls",
         "behaviorHints": {
           "notWebReady": true
         }
       },
       {
         "name": "SNT",
-        "title": "Ao vivo: Suleimán (20:00–21:00) · opção 2",
+        "title": "Ao vivo: Noticiero 24 Horas (20:00–22:00) · opção 2",
         "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/113.m3u8",
         "behaviorHints": {
           "notWebReady": true
@@ -105,7 +121,7 @@
     "streams": [
       {
         "name": "Trece",
-        "title": "Ao vivo: El noticiero - Tercera edición (20:30–21:00) · opção 1",
+        "title": "Ao vivo: 100 paraguayos dicen (20:45–21:45) · opção 1",
         "url": "https://tv.mitvparaguay.com/hls?id=trece&type=hls",
         "behaviorHints": {
           "notWebReady": true
@@ -113,7 +129,7 @@
       },
       {
         "name": "Trece",
-        "title": "Ao vivo: El noticiero - Tercera edición (20:30–21:00) · opção 2",
+        "title": "Ao vivo: 100 paraguayos dicen (20:45–21:45) · opção 2",
         "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/82.m3u8",
         "behaviorHints": {
           "notWebReady": true
@@ -172,7 +188,7 @@
     "streams": [
       {
         "name": "Paravisión",
-        "title": "Ao vivo: Fear Factor (20:00–21:00) · opção 1",
+        "title": "Ao vivo: Kung fu (20:00–21:00) · opção 1",
         "url": "http://45.170.130.224:8000/play/a032/index.m3u8?hls",
         "behaviorHints": {
           "notWebReady": true
@@ -180,7 +196,7 @@
       },
       {
         "name": "Paravisión",
-        "title": "Ao vivo: Fear Factor (20:00–21:00) · opção 2",
+        "title": "Ao vivo: Kung fu (20:00–21:00) · opção 2",
         "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/120.m3u8",
         "behaviorHints": {
           "notWebReady": true
@@ -203,7 +219,15 @@
     "streams": [
       {
         "name": "NPY",
-        "title": "Ao vivo: Telediario (20:00–21:00)",
+        "title": "Ao vivo",
+        "url": "https://tv.mitvparaguay.com/hls?id=npy&type=hls",
+        "behaviorHints": {
+          "notWebReady": true
+        }
+      },
+      {
+        "name": "NPY",
+        "title": "Ao vivo: Sin Vueltas (20:00–21:00)",
         "url": "https://copacogen.desdeparaguay.net/npy/npy_py_alta/playlist.m3u8?admin=tvaccion",
         "behaviorHints": {
           "notWebReady": true,
@@ -256,7 +280,7 @@
     "streams": [
       {
         "name": "Paraguay TV",
-        "title": "Ao vivo: Paraguay noticias - Edición central (20:00–21:00)",
+        "title": "Ao vivo: Curiosidades (20:00–21:00)",
         "url": "https://stream.paraguaytv.gov.py/memfs/bbe36fed-9b49-4d1d-adaa-4bd6d1b2e386.m3u8",
         "behaviorHints": {
           "notWebReady": true
@@ -312,7 +336,15 @@
     "streams": [
       {
         "name": "Unicanal",
-        "title": "Ao vivo: El repasador (19:00–21:00)",
+        "title": "Ao vivo",
+        "url": "https://tv.mitvparaguay.com/hls?id=unicanal&type=hls",
+        "behaviorHints": {
+          "notWebReady": true
+        }
+      },
+      {
+        "name": "Unicanal",
+        "title": "Ao vivo: El péndulo (20:45–22:00)",
         "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/72.m3u8",
         "behaviorHints": {
           "notWebReady": true
@@ -419,7 +451,7 @@
     "streams": [
       {
         "name": "TV Cultura",
-        "title": "Ao vivo: Jornal da Tarde (20:00–20:45) · opção 1",
+        "title": "Ao vivo: Cocoricó na Cidade (20:45–21:00) · opção 1",
         "url": "https://v-us-01.wisestream.io/memfs/e8740862-7a1f-45f3-acb2-4f357e144059.m3u8",
         "behaviorHints": {
           "notWebReady": true
@@ -427,7 +459,7 @@
       },
       {
         "name": "TV Cultura",
-        "title": "Ao vivo: Jornal da Tarde (20:00–20:45) · opção 2",
+        "title": "Ao vivo: Cocoricó na Cidade (20:45–21:00) · opção 2",
         "url": "https://cdn-5.nxplay.com.br/TV_CULTURA/index.m3u8",
         "behaviorHints": {
           "notWebReady": true
@@ -435,7 +467,7 @@
       },
       {
         "name": "TV Cultura",
-        "title": "Ao vivo: Jornal da Tarde (20:00–20:45) · opção 3",
+        "title": "Ao vivo: Cocoricó na Cidade (20:45–21:00) · opção 3",
         "url": "https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8",
         "behaviorHints": {
           "notWebReady": true
@@ -458,16 +490,16 @@
     "streams": [
       {
         "name": "Record",
-        "title": "Ao vivo: Balanço Geral - SP (20:30–23:30) · opção 1",
-        "url": "https://media.cdntvms.com.br/record_nacional_sat/index.m3u8",
+        "title": "Ao vivo: Balanço Geral - SP (20:30–23:30) · opção 2",
+        "url": "https://cdn.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/chunklist.m3u8",
         "behaviorHints": {
           "notWebReady": true
         }
       },
       {
         "name": "Record",
-        "title": "Ao vivo: Balanço Geral - SP (20:30–23:30) · opção 2",
-        "url": "https://cdn.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/chunklist.m3u8",
+        "title": "Ao vivo: Balanço Geral - SP (20:30–23:30) · opção 1",
+        "url": "https://media.cdntvms.com.br/record_nacional_sat/index.m3u8",
         "behaviorHints": {
           "notWebReady": true
         }
@@ -536,16 +568,16 @@
     "streams": [
       {
         "name": "Band",
-        "title": "Ao vivo: Os Donos da Bola - Rio de Janeiro (20:00–21:25) · opção 1",
-        "url": "https://media.cdntvms.com.br/band_sat/index.m3u8",
+        "title": "Ao vivo: Os Donos da Bola - Rio de Janeiro (20:00–21:25) · opção 2",
+        "url": "http://170.84.165.204/BAND_HD/index.m3u8",
         "behaviorHints": {
           "notWebReady": true
         }
       },
       {
         "name": "Band",
-        "title": "Ao vivo: Os Donos da Bola - Rio de Janeiro (20:00–21:25) · opção 2",
-        "url": "http://170.84.165.204/BAND_HD/index.m3u8",
+        "title": "Ao vivo: Os Donos da Bola - Rio de Janeiro (20:00–21:25) · opção 1",
+        "url": "https://media.cdntvms.com.br/band_sat/index.m3u8",
         "behaviorHints": {
           "notWebReady": true
         }
@@ -657,7 +689,7 @@
     "streams": [
       {
         "name": "TV Aparecida",
-        "title": "Ao vivo: Missa de Aparecida - Santuário Nacional (20:00–20:45) · opção 1",
+        "title": "Ao vivo: Devotos Mirins Show (20:45–21:00) · opção 1",
         "url": "https://cdn.jmvstream.com/w/LVW-9716/LVW9716_HbtQtezcaw/playlist.m3u8",
         "behaviorHints": {
           "notWebReady": true
@@ -665,7 +697,7 @@
       },
       {
         "name": "TV Aparecida",
-        "title": "Ao vivo: Missa de Aparecida - Santuário Nacional (20:00–20:45) · opção 2",
+        "title": "Ao vivo: Devotos Mirins Show (20:45–21:00) · opção 2",
         "url": "http://45.177.114.115/TV_APARECIDA_HD/index.m3u8",
         "behaviorHints": {
           "notWebReady": true
