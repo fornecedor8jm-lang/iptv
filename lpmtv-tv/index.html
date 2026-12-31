@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LPM TV — Ao vivo</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin:0; height:100%; background:#06142b; color:#fff;
+    font-family: system-ui, Arial, sans-serif; overflow:hidden; }
+  #menu { height:100%; display:flex; flex-direction:column; align-items:center;
+    justify-content:center; gap:2.2vh; text-align:center; padding:4vh 4vw;
+    background: radial-gradient(ellipse at 50% 35%, #123a75 0%, #06142b 70%); }
+  #menu img { width:min(34vw,420px); max-height:26vh; object-fit:contain; }
+  h1 { font-size:clamp(28px,4.5vw,64px); margin:0; letter-spacing:.02em; }
+  .sub { font-size:clamp(16px,1.8vw,28px); opacity:.85; margin:0; }
+  .live { display:inline-block; background:#e63946; border-radius:999px;
+    padding:.25em .9em; font-weight:700; font-size:clamp(14px,1.4vw,22px);
+    letter-spacing:.12em; }
+  nav { display:flex; gap:2vw; flex-wrap:wrap; justify-content:center; }
+  button { font:inherit; font-weight:700; cursor:pointer; border-radius:18px;
+    border:4px solid transparent; padding:.7em 1.6em;
+    font-size:clamp(20px,2.4vw,38px); background:#e63946; color:#fff;
+    outline:none; transition:transform .12s, border-color .12s, background .12s; }
+  button.secundario { background:rgba(255,255,255,.14); }
+  button:focus, button.foco { border-color:#fff; transform:scale(1.07);
+    box-shadow:0 0 0 6px rgba(230,57,70,.55), 0 18px 50px rgba(0,0,0,.5); }
+  .dica { font-size:clamp(14px,1.3vw,22px); opacity:.7; margin:0; }
+  #palco { position:fixed; inset:0; background:#000; display:none; }
+  #palco.ativo { display:block; }
+  #player { width:100%; height:100%; border:0; display:block; background:#000; }
+  #voltar { position:absolute; left:2vw; bottom:3vh; z-index:2;
+    font-size:clamp(16px,1.6vw,26px); padding:.5em 1.1em; opacity:.92; }
+</style>
+</head>
+<body>
+<main id="menu">
+  <img src="https://lpmtv.com/wp-content/uploads/2025/08/LPM.png" alt="LPM TV">
+  <span class="live">● AO VIVO</span>
+  <h1>LPM TV</h1>
+  <p class="sub">Canal 10.4 — transmissão oficial</p>
+  <nav>
+    <button id="assistir" autofocus>▶ Assistir ao vivo</button>
+    <button id="site" class="secundario">Site oficial</button>
+  </nav>
+  <p class="dica">Use as setas do controle e aperte OK</p>
+</main>
+
+<section id="palco" aria-label="Player LPM TV">
+  <iframe id="player" title="LPM TV ao vivo"
+    allow="autoplay; fullscreen; encrypted-media; picture-in-picture"
+    allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
+  <button id="voltar">← Voltar</button>
+</section>
+
+<script>
+  // Player oficial incorporado no site https://lpmtv.com/live
+  var PLAYER = "https://player.castr.com/playlist/69f4b52386031b5a696fc32a";
+  var SITE = "https://lpmtv.com/live";
+  var menu = document.getElementById("menu");
+  var palco = document.getElementById("palco");
+  var player = document.getElementById("player");
+  var botoes = [document.getElementById("assistir"), document.getElementById("site")];
+  var voltar = document.getElementById("voltar");
+  var foco = 0;
+
+  function focar(i) {
+    foco = (i + botoes.length) % botoes.length;
+    botoes.forEach(function (b, j) { b.classList.toggle("foco", j === foco); });
+    botoes[foco].focus();
+  }
+  function assistir() {
+    menu.style.display = "none";
+    palco.classList.add("ativo");
+    if (!player.src) player.src = PLAYER;
+    voltar.focus();
+    var el = document.documentElement;
+    if (el.requestFullscreen) { try { el.requestFullscreen(); } catch (e) {} }
+  }
+  function sair() {
+    palco.classList.remove("ativo");
+    player.removeAttribute("src");
+    menu.style.display = "flex";
+    if (document.fullscreenElement && document.exitFullscreen) document.exitFullscreen();
+    focar(0);
+  }
+  botoes[0].addEventListener("click", assistir);
+  botoes[1].addEventListener("click", function () { location.href = SITE; });
+  voltar.addEventListener("click", sair);
+
+  document.addEventListener("keydown", function (e) {
+    var k = e.key;
+    if (palco.classList.contains("ativo")) {
+      if (k === "Escape" || k === "Backspace" || k === "GoBack" || k === "BrowserBack") {
+        e.preventDefault(); sair();
+      }
+      return;
+    }
+    if (k === "ArrowRight" || k === "ArrowDown") { e.preventDefault(); focar(foco + 1); }
+    else if (k === "ArrowLeft" || k === "ArrowUp") { e.preventDefault(); focar(foco - 1); }
+    else if (k === "Enter" || k === " " || k === "MediaPlayPause") {
+      e.preventDefault(); botoes[foco].click();
+    }
+  });
+  focar(0);
+</script>
+</body>
+</html>
