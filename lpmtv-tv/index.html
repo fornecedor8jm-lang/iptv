@@ -61,7 +61,6 @@
   <nav>
     <button id="assistir" autofocus>▶ Assistir ao vivo</button>
     <button id="guia" class="secundario">Guia (EPG)</button>
-    <button id="site" class="secundario">Site oficial</button>
   </nav>
   <p class="dica">Use as setas do controle e aperte OK</p>
 </main>
@@ -85,11 +84,10 @@
 <script>
   // Player oficial incorporado no site https://lpmtv.com/live
   var PLAYER = "https://player.castr.com/playlist/69f4b52386031b5a696fc32a";
-  var SITE = "https://lpmtv.com/live";
   var menu = document.getElementById("menu");
   var palco = document.getElementById("palco");
   var player = document.getElementById("player");
-  var botoes = [document.getElementById("assistir"), document.getElementById("guia"), document.getElementById("site")];
+  var botoes = [document.getElementById("assistir"), document.getElementById("guia")];
   var voltar = document.getElementById("voltar");
   var foco = 0;
   var timerVoltar = null;
@@ -131,7 +129,6 @@
     focar(0);
   }
   botoes[0].addEventListener("click", assistir);
-  botoes[2].addEventListener("click", function () { location.href = SITE; });
   voltar.addEventListener("click", sair);
 
   document.addEventListener("keydown", function (e) {
